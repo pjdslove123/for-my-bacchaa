@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2027, Baachwa 🌷🐼</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="petalCanvas"></canvas>
+
+  <!-- Floating Mini Nav -->
+  <div class="top-pill">
+    <span class="dot"></span>
+    <span>2026 → 2027 &bull; for baachwa, from dhruv</span>
+  </div>
+
+  <main class="container">
+    <!-- HERO SECTION WITH LIVE NYE COUNTDOWN -->
+    <section class="hero reveal">
+      <div class="ny-badge">✨ NEW YEAR 2027 EDITION ✨</div>
+
+      <div class="panda-badge" id="pandaMascot" title="Tap me 🐼">
+        <svg viewBox="0 0 120 110" class="panda-svg">
+          <circle cx="28" cy="26" r="16" fill="#18181b"/>
+          <circle cx="92" cy="26" r="16" fill="#18181b"/>
+          <ellipse cx="60" cy="60" rx="44" ry="38" fill="#fafafa"/>
+          <ellipse cx="42" cy="56" rx="11" ry="14" transform="rotate(-18 42 56)" fill="#18181b"/>
+          <ellipse cx="78" cy="56" rx="11" ry="14" transform="rotate(18 78 56)" fill="#18181b"/>
+          <circle cx="44" cy="54" r="4" fill="#ffffff"/>
+          <circle cx="76" cy="54" r="4" fill="#ffffff"/>
+          <circle cx="45" cy="53" r="1.5" fill="#facc15"/>
+          <circle cx="75" cy="53" r="1.5" fill="#facc15"/>
+          <ellipse cx="32" cy="68" rx="6" ry="3.5" fill="#fde047" opacity="0.75"/>
+          <ellipse cx="88" cy="68" rx="6" ry="3.5" fill="#fde047" opacity="0.75"/>
+          <ellipse cx="60" cy="66" rx="5" ry="3.5" fill="#18181b"/>
+          <path d="M53 73 Q60 79 67 73" stroke="#18181b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <!-- Party Hat -->
+          <polygon points="60,4 46,24 74,24" fill="#facc15"/>
+          <circle cx="60" cy="4" r="3.5" fill="#fafafa"/>
+          <!-- Yellow Tulip -->
+          <path d="M60 105 L60 84" stroke="#a3e635" stroke-width="3" stroke-linecap="round"/>
+          <path d="M51 82 C51 72, 69 72, 69 82 C69 89, 51 89, 51 82 Z" fill="#facc15"/>
+          <path d="M55 75 L60 81 L65 75" fill="#eab308"/>
+        </svg>
+      </div>
+
+      <p class="eyebrow" id="nyEyebrow">Before 2026 ends, one honest heart to yours 🌷</p>
+      <h1 id="nyHeading">I’m Really Sorry, <span class="yellow-script">Baachwa</span></h1>
+      <p class="hero-sub">
+        I don’t want to carry a single bit of hurt into 2027. I know I say things in anger sometimes —
+        but we’ll fit it together and make everything alright. 🥺
+      </p>
+
+      <!-- Live Countdown Box -->
+      <div class="countdown-box" id="countdownBox">
+        <span class="cd-label" id="cdLabel">Stepping into 2027 together in</span>
+        <div class="cd-timer" id="cdTimer">
+          <div><span id="cdHours">00</span><small>hrs</small></div>
+          <span class="sep">:</span>
+          <div><span id="cdMins">00</span><small>min</small></div>
+          <span class="sep">:</span>
+          <div><span id="cdSecs">00</span><small>sec</small></div>
+        </div>
+      </div>
+
+      <div class="scroll-cue">scroll slowly into our new year ↓</div>
+    </section>
+
+    <!-- SECTION 1: LEAVING THE HURT IN 2026 -->
+    <section class="card paper-card reveal">
+      <div class="tape"></div>
+      <span class="tag-line">— leaving the hurt in 2026 —</span>
+      <p class="handwriting">
+        i said something i knew would hurt u, and i said it anyway because i really didn't know how u felt after that…
+        but now I realise your pain, <span class="hl-yellow">baachwa</span>.
+      </p>
+      <p class="handwriting">
+        then i went quiet for a whole night and let u sit in it alone.
+        <span class="hl-gray">that was the worst part.</span>
+      </p>
+      <p class="handwriting">
+        i'm not going to tell u i was tired, or stressed, or that u also said things.
+        <span class="hl-yellow">none of that is coming with us into 2027.</span>
+      </p>
+    </section>
+
+    <!-- SECTION 2: THREE 2027 PROMISES -->
+    <section class="promises-grid">
+      <div class="card dark-card reveal">
+        <div class="icon-pill">🌷</div>
+        <h3>2027 Promise #1: Real Change</h3>
+        <p>No empty New Year resolutions — I’m genuinely working on my temper, my patience, and how I speak to you when things get heavy.</p>
+      </div>
+      <div class="card dark-card reveal">
+        <div class="icon-pill">🤍</div>
+        <h3>2027 Promise #2: Never Alone</h3>
+        <p>No more going silent and leaving you overthinking through the night. Whatever happens this year, we’ll face it together.</p>
+      </div>
+      <div class="card dark-card reveal">
+        <div class="icon-pill">🐼</div>
+        <h3>2027 Promise #3: Your Pace</h3>
+        <p>You don’t have to rush to forget anything. Take all the time your heart needs — I’ll be right here, steady and gentle.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 3: NEW YEAR NOTEBOOK LETTER -->
+    <section class="card notebook-card reveal">
+      <div class="tape yellow-tape"></div>
+      <div class="notebook-header">
+        <span>hey u 🤍, happy almost-2027</span>
+        <span class="mini-tulip">🌷</span>
+      </div>
+      <div class="notebook-body">
+        <p>i've been carrying this around since it happened, and i couldn't let the year end without saying it properly.</p>
+        <p>not in the dramatic way ~ in the quiet way, where i keep replaying the exact second i could've chosen better and didn't.</p>
+        <p><strong>here's the thing i actually want u to know:</strong><br>
+        i'm not sorry because u're upset with me. i'd be sorry even if u'd forgiven me on the spot.</p>
+        <p>i'm sorry because i made the safest person in my life feel unsafe for a bit. and that's not a small thing to me.</p>
+        <p>and when u're ready, i'd really love to hug u into the new year.</p>
+        <p class="final-truth">i am sorry. i love u. happy new year, baachwa.</p>
+        <div class="signature">— dhruv, still yours in 2027 ✦</div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: OUR 2026 MEMORIES POLAROID GALLERY -->
+    <section class="gallery-section">
+      <div class="section-head reveal">
+        <span class="tag-line">best parts of my 2026</span>
+        <h2>Every Version of <span class="yellow-script">You &amp; Me</span></h2>
+      </div>
+
+      <!-- Featured Chocolate & Vanilla Card -->
+      <div class="featured-memory card dark-card reveal">
+        <div class="featured-img-wrap">
+          <img src="images/hands.jpg" alt="Holding hands" class="rot-90" />
+        </div>
+        <div class="featured-text">
+          <span class="cv-badge">🍫 Chocolate &amp; Vanilla 🍦</span>
+          <h3>My favorite part of 2026 — and the only thing I want in 2027</h3>
+          <p>Two opposites that fit together anyway. Holding onto you is still my favorite place to be.</p>
+        </div>
+      </div>
+
+      <!-- Polaroid Grid -->
+      <div class="polaroid-grid">
+        <figure class="polaroid reveal">
+          <div class="img-box"><img src="images/firstmeet.jpg" alt="1st meeting" /></div>
+          <figcaption>our 1st meeting — the day u wouldn't stop smiling 🌟</figcaption>
+        </figure>
+
+        <figure class="polaroid reveal">
+          <div class="img-box"><img src="images/purple.jpg" alt="Hide hoke milne wali memory" class="rot-90" /></div>
+          <figcaption>hide hoke milne wali memo… u laughing at something i said 🥺</figcaption>
+        </figure>
+
+        <figure class="polaroid reveal">
+          <div class="img-box"><img src="images/concert1.jpg" alt="1st concert type hidden meeting" class="rot-90" /></div>
+          <figcaption>hamari 1st concert-type hidden meeting — nothing special, that’s the point.</figcaption>
+        </figure>
+
+        <figure class="polaroid reveal">
+          <div class="img-box"><img src="images/bows.jpg" alt="My chatpati babe" class="rot-90" /></div>
+          <figcaption>my chatpati babe 🎀✨</figcaption>
+        </figure>
+
+        <figure class="polaroid reveal">
+          <div class="img-box"><img src="images/hug.jpg" alt="Warm hug after resolving everything" /></div>
+          <figcaption>saving this look for a warm New Year hug after resolving everything 🤍</figcaption>
+        </figure>
+
+        <figure class="polaroid reveal">
+          <div class="img-box"><img src="images/kiss.jpg" alt="When talking was easy" class="rot-90" /></div>
+          <figcaption>when talking to me was easy ✦</figcaption>
+        </figure>
+      </div>
+
+      <!-- Special Childhood Card -->
+      <div class="childhood-card card paper-card reveal">
+        <div class="childhood-img">
+          <img src="images/childhood.jpg" alt="Little Baachwa" />
+        </div>
+        <div class="childhood-copy">
+          <span class="tag-line">2027 &amp; every year after</span>
+          <p class="handwriting">
+            “Kitni bhi badi ho jaye, mature ho jaye, rahegi to mere liye aise hi…
+            aur chahe hum kitna bhi door chale jaye, <span class="hl-yellow">hum sab thik kar lenge saath mein.</span>”
+          </p>
+          <span class="mini-note">i'd take this over being right, every single year 🙇🏻‍♂️</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: NEW YEAR TULIP WISHES & QUESTION -->
+    <section class="finale-card card dark-card reveal" id="finaleCard">
+      <div class="tulip-row" id="tulipGarden">
+        <button class="tulip-btn" data-note="2027 Wish #1: You always feel safe & loved with me 🤍">🌷</button>
+        <button class="tulip-btn" data-note="2027 Wish #2: More hidden meetings & endless laughs 🐼">🌷</button>
+        <button class="tulip-btn" data-note="2027 Wish #3: Chocolate & Vanilla sticking together 🍫🍦">🌷</button>
+        <button class="tulip-btn" data-note="Happy New Year 2027, Baachwa — Still yours, Dhruv ✨">🌷</button>
+      </div>
+      <p class="tulip-hint" id="tulipNote">tap a yellow tulip above for a 2027 wish 🌷</p>
+
+      <h2>Can we start 2027 fresh — one step at a time?</h2>
+      <p class="finale-sub">No pressure, no rushing — just a softer, happier new year for us.</p>
+
+      <div class="btn-group" id="choiceBtns">
+        <button class="btn-yes" id="yesBtn">Happy New Year, let’s restart 🌷✨</button>
+        <button class="btn-later" id="laterBtn">I need a little time 🤍</button>
+      </div>
+
+      <div class="response-box hidden" id="responseBox"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    happy new year 2027 &bull; made with yellow tulips &amp; a sleepy panda by dhruv
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
