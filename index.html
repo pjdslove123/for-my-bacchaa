@@ -200,4 +200,731 @@
 
     .cd-timer .sep {
       font-size: 1.4rem;
-      color: rgba(250, 204, 2
+      color: rgba(250, 204, 21, 0.5);
+      margin-top: -12px;
+    }
+
+    .scroll-cue {
+      margin-top: 24px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      animation: floatCue 2.2s ease-in-out infinite;
+    }
+
+    @keyframes floatCue {
+      0%, 100% { transform: translateY(0); opacity: 0.55; }
+      50% { transform: translateY(6px); opacity: 1; }
+    }
+
+    /* CARDS */
+    .card {
+      border-radius: 26px;
+      padding: 30px 24px;
+      position: relative;
+    }
+
+    .dark-card {
+      background: linear-gradient(160deg, var(--surface-2), var(--surface));
+      border: 1px solid var(--border);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+
+    .paper-card {
+      background: var(--paper);
+      color: var(--paper-ink);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    }
+
+    .tape {
+      width: 96px;
+      height: 24px;
+      background: rgba(161, 161, 170, 0.45);
+      position: absolute;
+      top: -11px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      border-radius: 4px;
+    }
+
+    .yellow-tape {
+      background: rgba(250, 204, 21, 0.6);
+      transform: translateX(-50%) rotate(2deg);
+    }
+
+    .tag-line {
+      display: block;
+      text-align: center;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #71717a;
+      margin-bottom: 16px;
+    }
+
+    .handwriting {
+      font-family: 'Caveat', cursive;
+      font-size: 1.62rem;
+      line-height: 1.42;
+      margin-bottom: 14px;
+    }
+
+    .hl-yellow {
+      background: #fef08a;
+      color: #18181b;
+      padding: 1px 7px;
+      border-radius: 5px;
+    }
+
+    .hl-gray {
+      background: #e4e4e7;
+      color: #18181b;
+      padding: 1px 7px;
+      border-radius: 5px;
+    }
+
+    /* PROMISES */
+    .promises-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+      gap: 16px;
+    }
+
+    .icon-pill {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: var(--yellow-soft);
+      border: 1px solid rgba(250, 204, 21, 0.32);
+      display: grid;
+      place-items: center;
+      font-size: 1.25rem;
+      margin-bottom: 14px;
+    }
+
+    .promises-grid h3 {
+      font-size: 1.04rem;
+      margin-bottom: 6px;
+      color: #ffffff;
+    }
+
+    .promises-grid p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* NOTEBOOK LETTER */
+    .notebook-card {
+      background-color: #faf9f5;
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 31px,
+        #e4e4e0 32px
+      );
+      color: #27272a;
+      border-left: 5px solid #facc15;
+    }
+
+    .notebook-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Caveat', cursive;
+      font-size: 1.85rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #18181b;
+    }
+
+    .notebook-body p {
+      font-family: 'Caveat', cursive;
+      font-size: 1.54rem;
+      line-height: 32px;
+      margin-bottom: 12px;
+    }
+
+    .final-truth {
+      font-weight: 700;
+      color: #09090b;
+    }
+
+    .signature {
+      text-align: right;
+      font-family: 'Caveat', cursive;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #b45309;
+      margin-top: 10px;
+    }
+
+    /* GALLERY */
+    .section-head {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .section-head h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.3rem;
+      color: #fff;
+    }
+
+    .featured-memory {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 22px;
+      align-items: center;
+      margin-bottom: 24px;
+      border: 1px solid rgba(250, 204, 21, 0.25);
+    }
+
+    .featured-img-wrap {
+      width: 100%;
+      aspect-ratio: 4 / 4.5;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #09090b;
+      border: 1px solid var(--border);
+    }
+
+    .featured-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .cv-badge {
+      display: inline-block;
+      background: var(--yellow-soft);
+      color: var(--yellow);
+      border: 1px solid rgba(250, 204, 21, 0.38);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .featured-text h3 {
+      font-size: 1.28rem;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    .featured-text p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .polaroid-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-bottom: 26px;
+    }
+
+    .polaroid {
+      background: #f5f5f3;
+      color: #18181b;
+      padding: 12px 12px 18px;
+      border-radius: 14px;
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.55);
+      transition: transform 0.3s ease;
+    }
+
+    .polaroid:nth-child(odd) { transform: rotate(-1.1deg); }
+    .polaroid:nth-child(even) { transform: rotate(1.1deg); }
+    .polaroid:hover { transform: rotate(0deg) translateY(-4px); }
+
+    .img-box {
+      width: 100%;
+      aspect-ratio: 4 / 4.4;
+      overflow: hidden;
+      border-radius: 10px;
+      background: #18181b;
+      margin-bottom: 10px;
+    }
+
+    .img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .polaroid figcaption {
+      font-family: 'Caveat', cursive;
+      font-size: 1.38rem;
+      line-height: 1.25;
+      text-align: center;
+      color: #18181b;
+    }
+
+    /* CHILDHOOD CARD */
+    .childhood-card {
+      display: grid;
+      grid-template-columns: 165px 1fr;
+      gap: 22px;
+      align-items: center;
+    }
+
+    .childhood-img img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 3px solid #fff;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.18);
+      display: block;
+    }
+
+    .childhood-copy .tag-line { text-align: left; margin-bottom: 6px; }
+    .mini-note { font-size: 0.85rem; color: #52525b; }
+
+    /* FINALE */
+    .finale-card {
+      text-align: center;
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      background: radial-gradient(circle at 50% 0%, rgba(250, 204, 21, 0.12), var(--surface) 65%);
+    }
+
+    .tulip-row {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+
+    .tulip-btn {
+      background: var(--yellow-soft);
+      border: 1px solid rgba(250, 204, 21, 0.4);
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      font-size: 1.45rem;
+      cursor: pointer;
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+
+    .tulip-btn:hover {
+      transform: translateY(-4px) scale(1.1);
+      background: rgba(250, 204, 21, 0.32);
+    }
+
+    .tulip-hint {
+      font-size: 0.9rem;
+      color: var(--yellow);
+      min-height: 26px;
+      margin-bottom: 18px;
+      font-weight: 500;
+    }
+
+    .finale-card h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    .finale-sub {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .btn-yes, .btn-later {
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-yes {
+      background: linear-gradient(135deg, #fde047, #facc15);
+      color: #121215;
+      box-shadow: 0 10px 28px rgba(250, 204, 21, 0.35);
+    }
+
+    .btn-yes:hover { transform: translateY(-2px); }
+
+    .btn-later {
+      background: #27272a;
+      color: #f4f4f5;
+      border: 1px solid var(--border);
+    }
+
+    .response-box {
+      margin-top: 22px;
+      padding: 18px;
+      border-radius: 18px;
+      background: rgba(250, 204, 21, 0.12);
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      font-family: 'Caveat', cursive;
+      font-size: 1.58rem;
+      color: #fef08a;
+    }
+
+    .hidden { display: none; }
+
+    .footer {
+      text-align: center;
+      padding: 20px 16px 42px;
+      font-size: 0.8rem;
+      color: #71717a;
+    }
+
+    /* SCROLL REVEAL */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 600px) {
+      .featured-memory, .childhood-card { grid-template-columns: 1fr; }
+      .polaroid-grid { grid-template-columns: 1fr; }
+      .childhood-img { max-width: 210px; margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="petalCanvas"></canvas>
+
+  <div class="top-pill">
+    <span class="dot"></span>
+    <span>2026 → 2027 &bull; for baachwa, from dhruv</span>
+  </div>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero reveal">
+      <div class="ny-badge">✨ HAPPY NEW YEAR 2027 EDITION ✨</div>
+
+      <div class="panda-badge" id="pandaMascot" title="Tap me 🐼">
+        <svg viewBox="0 0 120 110">
+          <circle cx="28" cy="26" r="16" fill="#18181b"/>
+          <circle cx="92" cy="26" r="16" fill="#18181b"/>
+          <ellipse cx="60" cy="60" rx="44" ry="38" fill="#fafafa"/>
+          <ellipse cx="42" cy="56" rx="11" ry="14" transform="rotate(-18 42 56)" fill="#18181b"/>
+          <ellipse cx="78" cy="56" rx="11" ry="14" transform="rotate(18 78 56)" fill="#18181b"/>
+          <circle cx="44" cy="54" r="4" fill="#ffffff"/>
+          <circle cx="76" cy="54" r="4" fill="#ffffff"/>
+          <circle cx="45" cy="53" r="1.5" fill="#facc15"/>
+          <circle cx="75" cy="53" r="1.5" fill="#facc15"/>
+          <ellipse cx="32" cy="68" rx="6" ry="3.5" fill="#fde047" opacity="0.85"/>
+          <ellipse cx="88" cy="68" rx="6" ry="3.5" fill="#fde047" opacity="0.85"/>
+          <ellipse cx="60" cy="66" rx="5" ry="3.5" fill="#18181b"/>
+          <path d="M53 73 Q60 79 67 73" stroke="#18181b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <polygon points="60,4 46,24 74,24" fill="#facc15"/>
+          <circle cx="60" cy="4" r="3.5" fill="#fafafa"/>
+          <path d="M60 105 L60 84" stroke="#a3e635" stroke-width="3" stroke-linecap="round"/>
+          <path d="M51 82 C51 72, 69 72, 69 82 C69 89, 51 89, 51 82 Z" fill="#facc15"/>
+          <path d="M55 75 L60 81 L65 75" fill="#eab308"/>
+        </svg>
+      </div>
+
+      <p class="eyebrow" id="nyEyebrow">Before 2026 ends, one honest heart to yours 🌷</p>
+      <h1 id="nyHeading">I’m Really Sorry, <span class="yellow-script">Baachwa</span></h1>
+      <p class="hero-sub">
+        I don’t want to carry a single bit of hurt into 2027. I know I say things in anger sometimes —
+        but we’ll fit it together and make everything alright. 🥺
+      </p>
+
+      <div class="countdown-box">
+        <span class="cd-label" id="cdLabel">Stepping into 2027 together in</span>
+        <div class="cd-timer">
+          <div><span id="cdHours">00</span><small>hrs</small></div>
+          <span class="sep">:</span>
+          <div><span id="cdMins">00</span><small>min</small></div>
+          <span class="sep">:</span>
+          <div><span id="cdSecs">00</span><small>sec</small></div>
+        </div>
+      </div>
+
+      <div class="scroll-cue">scroll slowly into our new year ↓</div>
+    </section>
+
+    <!-- CONFESSION PAPER -->
+    <section class="card paper-card reveal">
+      <div class="tape"></div>
+      <span class="tag-line">— leaving the hurt in 2026 —</span>
+      <p class="handwriting">
+        i said something i knew would hurt u, and i said it anyway because i really didn't know how u felt after that…
+        but now I realise your pain, <span class="hl-yellow">baachwa</span>.
+      </p>
+      <p class="handwriting">
+        then i went quiet for a whole night and let u sit in it alone.
+        <span class="hl-gray">that was the worst part.</span>
+      </p>
+      <p class="handwriting">
+        i'm not going to tell u i was tired, or stressed, or that u also said things.
+        <span class="hl-yellow">none of that is coming with us into 2027.</span>
+      </p>
+    </section>
+
+    <!-- PROMISES -->
+    <section class="promises-grid">
+      <div class="card dark-card reveal">
+        <div class="icon-pill">🌷</div>
+        <h3>2027 Promise #1: Real Change</h3>
+        <p>No empty New Year resolutions — I’m genuinely working on my temper, my patience, and how I speak to you when things get heavy.</p>
+      </div>
+      <div class="card dark-card reveal">
+        <div class="icon-pill">🤍</div>
+        <h3>2027 Promise #2: Never Alone</h3>
+        <p>No more going silent and leaving you overthinking through the night. Whatever happens this year, we’ll face it together.</p>
+      </div>
+      <div class="card dark-card reveal">
+        <div class="icon-pill">🐼</div>
+        <h3>2027 Promise #3: Your Pace</h3>
+        <p>You don’t have to rush to forget anything. Take all the time your heart needs — I’ll be right here, steady and gentle.</p>
+      </div>
+    </section>
+
+    <!-- NOTEBOOK LETTER -->
+    <section class="card notebook-card reveal">
+      <div class="tape yellow-tape"></div>
+      <div class="notebook-header">
+        <span>hey u 🤍, happy almost-2027</span>
+        <span>🌷</span>
+      </div>
+      <div class="notebook-body">
+        <p>i've been carrying this around since it happened, and i couldn't let the year end without saying it properly.</p>
+        <p>not in the dramatic way ~ in the quiet way, where i keep replaying the exact second i could've chosen better and didn't.</p>
+        <p><strong>here's the thing i actually want u to know:</strong><br>
+        i'm not sorry because u're upset with me. i'd be sorry even if u'd forgiven me on the spot.</p>
+        <p>i'm sorry because i made the safest person in my life feel unsafe for a bit. and that's not a small thing to me.</p>
+        <p>and when u're ready, i'd really love to hug u into the new year.</p>
+        <p class="final-truth">i am sorry. i love u. happy new year, baachwa.</p>
+        <div class="signature">— dhruv, still yours in 2027 ✦</div>
+      </div>
+    </section>
+
+    <!-- MEMORIES GALLERY -->
+    <section class="gallery-section">
+      <div class="section-head reveal">
+        <span class="tag-line">best parts of my 2026</span>
+        <h2>Every Version of <span class="yellow-script">You &amp; Me</span></h2>
+      </div>
+
+      <div class="featured-memory card dark-card reveal">
+        <div class="featured-img-wrap">
+          <img src="images/hands.jpg" alt="Holding hands" />
+        </div>
+        <div class="featured-text">
+          <span class="cv-badge">🍫 Chocolate &amp; Vanilla 🍦</span>
+          <h3>My favorite part of 2026 — and the only thing I want in 2027</h3>
+          <p>Two opposites that fit together anyway. Holding onto you is still my favorite place to be.</p>
+        </div>
+      </div>
+
+      <div class="polaroid-grid">
+        <figure class="polaroid reveal">
+          <div class="img-box"><img src="images/firstmeet.jpg" alt="1st meeting" /></div>
+          <figcaption>our 1st meeting — the day u wouldn't stop smiling 🌟</figcaption>
+        </figure>
+
+        <figure class="polaroid reveal">
+          <div class="img-box"><img src="images/purple.jpg" alt="Hide hoke milne wali memory" /></div>
+          <figcaption>hide hoke milne wali memo… u laughing at something i said 🥺</figcaption>
+        </figure>
+
+        <figure class="polaroid reveal">
+          <div class="img-box"><img src="images/concert1.jpg" alt="1st concert type hidden meeting" /></div>
+          <figcaption>hamari 1st concert-type hidden meeting — nothing special, that’s the point.</figcaption>
+        </figure>
+
+        <figure class="polaroid reveal">
+          <div class="img-box"><img src="images/bows.jpg" alt="My chatpati babe" /></div>
+          <figcaption>my chatpati babe 🎀✨</figcaption>
+        </figure>
+
+        <figure class="polaroid reveal">
+          <div class="img-box"><img src="images/hug.jpg" alt="Warm hug after resolving everything" /></div>
+          <figcaption>saving this look for a warm New Year hug after resolving everything 🤍</figcaption>
+        </figure>
+
+        <figure class="polaroid reveal">
+          <div class="img-box"><img src="images/kiss.jpg" alt="When talking was easy" /></div>
+          <figcaption>when talking to me was easy ✦</figcaption>
+        </figure>
+      </div>
+
+      <div class="childhood-card card paper-card reveal">
+        <div class="childhood-img">
+          <img src="images/childhood.jpg" alt="Little Baachwa" />
+        </div>
+        <div class="childhood-copy">
+          <span class="tag-line">2027 &amp; every year after</span>
+          <p class="handwriting">
+            “Kitni bhi badi ho jaye, mature ho jaye, rahegi to mere liye aise hi…
+            aur chahe hum kitna bhi door chale jaye, <span class="hl-yellow">hum sab thik kar lenge saath mein.</span>”
+          </p>
+          <span class="mini-note">i'd take this over being right, every single year 🙇🏻‍♂️</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINALE -->
+    <section class="finale-card card dark-card reveal">
+      <div class="tulip-row">
+        <button class="tulip-btn" data-note="2027 Wish #1: You always feel safe & loved with me 🤍">🌷</button>
+        <button class="tulip-btn" data-note="2027 Wish #2: More hidden meetings & endless laughs 🐼">🌷</button>
+        <button class="tulip-btn" data-note="2027 Wish #3: Chocolate & Vanilla sticking together 🍫🍦">🌷</button>
+        <button class="tulip-btn" data-note="Happy New Year 2027, Baachwa — Still yours, Dhruv ✨">🌷</button>
+      </div>
+      <p class="tulip-hint" id="tulipNote">tap a yellow tulip above for a 2027 wish 🌷</p>
+
+      <h2>Can we start 2027 fresh — one step at a time?</h2>
+      <p class="finale-sub">No pressure, no rushing — just a softer, happier new year for us.</p>
+
+      <div class="btn-group">
+        <button class="btn-yes" id="yesBtn">Happy New Year, let’s restart 🌷✨</button>
+        <button class="btn-later" id="laterBtn">I need a little time 🤍</button>
+      </div>
+
+      <div class="response-box hidden" id="responseBox"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    happy new year 2027 &bull; made with yellow tulips &amp; a sleepy panda by dhruv
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver(
+      (entries) => entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add('visible'); }),
+      { threshold: 0.08 }
+    );
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    const cdHours = document.getElementById('cdHours');
+    const cdMins = document.getElementById('cdMins');
+    const cdSecs = document.getElementById('cdSecs');
+    const cdLabel = document.getElementById('cdLabel');
+    const nyHeading = document.getElementById('nyHeading');
+    const nyEyebrow = document.getElementById('nyEyebrow');
+    let celebratedMidnight = false;
+
+    function updateCountdown() {
+      const now = new Date();
+      const target = new Date(2027, 0, 1, 0, 0, 0);
+      const diff = target - now;
+      if (diff <= 0) {
+        cdHours.textContent = '20';
+        cdMins.textContent = '27';
+        cdSecs.textContent = '✨';
+        cdLabel.textContent = 'Happy New Year 2027, My Baachwa 🌷🐼';
+        nyEyebrow.textContent = '✨ Welcome to 2027, my favorite human ✨';
+        nyHeading.innerHTML = 'Happy New Year 2027, <span class="yellow-script">Baachwa</span>';
+        if (!celebratedMidnight) { celebratedMidnight = true; spawnBurst(55); }
+        return;
+      }
+      cdHours.textContent = String(Math.floor(diff / 3600000)).padStart(2, '0');
+      cdMins.textContent = String(Math.floor((diff / 60000) % 60)).padStart(2, '0');
+      cdSecs.textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, '0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    const tulipNote = document.getElementById('tulipNote');
+    document.querySelectorAll('.tulip-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        tulipNote.textContent = btn.dataset.note;
+        spawnBurst(16);
+      });
+    });
+
+    document.getElementById('pandaMascot').addEventListener('click', () => spawnBurst(22));
+
+    const responseBox = document.getElementById('responseBox');
+    document.getElementById('yesBtn').addEventListener('click', () => {
+      responseBox.classList.remove('hidden');
+      responseBox.innerHTML = "Happy New Year 2027, baachwa 🌷🐼✨<br>Thank you for giving us a fresh start — text me whenever you're ready, I'm right here.";
+      spawnBurst(45);
+    });
+    document.getElementById('laterBtn').addEventListener('click', () => {
+      responseBox.classList.remove('hidden');
+      responseBox.innerHTML = "Happy New Year 2027, baachwa 🤍<br>Take all the time you need — no rush at all, I'll be right here waiting gently.";
+    });
+
+    const canvas = document.getElementById('petalCanvas');
+    const ctx = canvas.getContext('2d');
+    let width, height;
+    const particles = [];
+    function resize() {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resize);
+    resize();
+
+    function createParticle(burst = false) {
+      return {
+        x: burst ? width / 2 + (Math.random() - 0.5) * 200 : Math.random() * width,
+        y: burst ? height * 0.65 : -20,
+        size: 4 + Math.random() * 6,
+        speedY: burst ? -(2.5 + Math.random() * 4.5) : 0.6 + Math.random() * 1.1,
+        speedX: (Math.random() - 0.5) * (burst ? 6 : 0.8),
+        rot: Math.random() * Math.PI * 2,
+        rotSpeed: (Math.random() - 0.5) * 0.04,
+        alpha: 0.5 + Math.random() * 0.45,
+        isSpark: Math.random() > 0.65,
+        burst
+      };
+    }
+    for (let i = 0; i < 28; i++) {
+      const p = createParticle(false);
+      p.y = Math.random() * height;
+      particles.push(p);
+    }
+    function spawnBurst(count) {
+      for (let i = 0; i < count; i++) particles.push(createParticle(true));
+    }
+    function animate() {
+      ctx.clearRect(0, 0, width, height);
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        p.x += p.speedX;
+        p.y += p.speedY;
+        p.rot += p.rotSpeed;
+        if (p.burst) p.speedY += 0.09;
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        ctx.fillStyle = p.isSpark ? `rgba(255, 255, 255, ${p.alpha})` : `rgba(250, 204, 21, ${p.alpha})`;
+        ctx.beginPath();
+        if (p.isSpark) ctx.arc(0, 0, p.size * 0.45, 0, Math.PI * 2);
+        else ctx.ellipse(0, 0, p.size, p.size * 0.55, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+        if (p.y > height + 30) {
+          if (p.burst) particles.splice(i, 1);
+          else Object.assign(p, createParticle(false));
+        }
+      }
+      requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>
