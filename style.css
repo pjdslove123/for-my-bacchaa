@@ -1,0 +1,66 @@
+/* NEW YEAR 2027 ADDITIONS */
+.ny-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: #18181b;
+  background: var(--yellow);
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+  box-shadow: 0 0 24px rgba(250, 204, 21, 0.35);
+}
+
+.countdown-box {
+  margin: 22px auto 4px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  background: rgba(24, 24, 27, 0.85);
+  border: 1px solid rgba(250, 204, 21, 0.3);
+  padding: 14px 24px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+.cd-label {
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+
+.cd-timer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.cd-timer div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 44px;
+}
+
+.cd-timer span {
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: var(--yellow);
+  line-height: 1.1;
+}
+
+.cd-timer small {
+  font-size: 0.68rem;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.cd-timer .sep {
+  font-size: 1.3rem;
+  color: var(--muted);
+  margin-top: -10px;
+}
